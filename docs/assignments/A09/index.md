@@ -27,7 +27,7 @@ I then modeled this validated frame in SolidWorks.
 
 <img src="PulleyFrame.png" alt="Frame CAD" width="600">
 
-
+<a href="PulleyFrame.SLDPRT" download>Download Frame CAD File</a>
 
 ## Decide
 
