@@ -15,6 +15,11 @@ The second step of this assignment is finding the minimum shaft diameter for a s
 
 <img src="PulleyMath2.png" alt="Shaft Design Math" width="600">
 
+The third step of this assignment is designing a journal bearing and selecting an appropriate material for it based on PV values. Ultimately I selected Teflon as my material as it's PV rating of ~10,000-15,000 psi-ft/min is substantially greater than my calculated 2874 psi-ft/min, and is a frequently used material for journal bearings.
+
+<img src="PulleyMath3.png" alt="Journal Bearing Design Math" width="600">
+
+
 
 ## Decide
 
