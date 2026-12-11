@@ -23,10 +23,17 @@ Lastly, I manually calculated each unknown value by plugging in respective value
 
 <img src="A3Numerical.png" alt="Numerical Solutions" width="500">
 
-Once i had all of my manual calculations done, I could then model the bar in SolidWorks and conduct an FEA on it, validating the design.
+Once i had all of my manual calculations done, I could then parametrically model the bar in SolidWorks and conduct an FEA on it, validating the design.
+
+Here I input the variables needed in the equations window.
 
 <img src="A3Parametric.png" alt="Parametric Modeling" width="500">
+
+Here I applied the fixture and load to the bar as described in the assignment.
+
 <img src="A3FEAsetup.png" alt="Setting Up FEA" width="500">
+
+Here are the Von Mises, Deflection, and Strain result from my FEA. The maximum stress found was 2757 psi, which is somewhat larger than my calculated value of 2546 psi, but still results in a valid assessment as it's far less than Sy at 40,000 psi. The maximum displacement is within the parameter of 0.009 in as expected, and the strain diagram was not really needed for this assignment.
 <img src="A3VonMises.png" alt="FEA Von Mises" width="500">
 <img src="A3Displacement.png" alt="FEA Displacement" width="500">
 <img src="A3Strain.png" alt="FEA Strain" width="500">
