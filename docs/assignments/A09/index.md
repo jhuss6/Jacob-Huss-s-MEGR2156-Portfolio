@@ -2,6 +2,7 @@
 
 ## Objective
 
+This assignment covers the design of various components within a pulley system meant to transfer power between two axis. The distance between the axis is to be 4-6 in, the tension to be 4-6 lbf, and rotational speed to be 1000-2000 RPM. They pulleys both have diameters of 3 in. Some materials were already selected (Polyurethane Belt, 1060 hardened steel shaft) while others were left for students to decide (Journal Bearing, Frame)
 
 ## Analyze & Decide
 
@@ -13,7 +14,7 @@ The first step of this assignment is finding the appropriate dimensions for the 
 
 Part 2: Shaft Calculations
 
-The second step of this assignment is finding the minimum shaft diameter for a shaft made from AISI 1026 hardened steel, the diameter coming from the calculated minimum area when the torque is applied. Here is my math for my shaft design.
+The second step of this assignment is finding the minimum shaft diameter for a shaft made from 1060 hardened steel, the diameter coming from the calculated minimum area when the torque is applied. Here is my math for my shaft design.
 
 <img src="PulleyMath2.png" alt="Shaft Design Math" width="600">
 
@@ -25,7 +26,7 @@ The third step of this assignment is designing a journal bearing and selecting a
 
 Part 4: Frame Design
 
-Lastly I had to design a frame for this pulley system, which I did by first selecting dimensions and then running validation calculations to check if they are sufficient as shown below. 
+Lastly I had to design a frame for this pulley system, which I did by first selecting dimensions and then running validation calculations to check if they are sufficient as shown below. My selected material was AISI 1020 steel.
 
 <img src="PulleyFrameDesign.png" alt="Frame Design" width="600">
 
