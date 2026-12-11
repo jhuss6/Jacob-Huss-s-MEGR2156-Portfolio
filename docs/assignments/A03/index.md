@@ -47,3 +47,7 @@ Design Reflection
 
 The maximum stress found was 2757 psi, which is somewhat larger than my calculated value of 2546 psi, but still results in a valid assessment as it's far less than Sy at 40,000 psi. The maximum displacement is within the parameter of 0.009 in as expected which is to be expected as it is a limiting factor in the parametric math, and the percent difference is essentially 0% but not literally because of minor variations in the simulation modeling. The strain diagram was not really needed for this assignment. I'd trust both deflection measurements the same amount since they are essentially equal.
 
+Pin Hole
+
+Assuming there is a hypothetical 1/8 in pin hole on the left side of the bar, the kt value would be close to 2-2.2, resulting in a max stress at the hole of about 6066 psi which is still far lower than 40,000 psi and results in a valid design.
+
