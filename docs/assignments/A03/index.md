@@ -29,6 +29,8 @@ Here I input the variables needed in the equations window.
 
 <img src="A3Parametric.png" alt="Parametric Modeling" width="500">
 
+<a href="A3Bar.SLDPRT" download>Download Bar CAD File</a>
+
 Here I applied the fixture and load to the bar as described in the assignment.
 
 <img src="A3FEAsetup.png" alt="Setting Up FEA" width="500">
