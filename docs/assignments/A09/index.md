@@ -19,6 +19,14 @@ The third step of this assignment is designing a journal bearing and selecting a
 
 <img src="PulleyMath3.png" alt="Journal Bearing Design Math" width="600">
 
+Lastly I had to design a frame for this pulley system, which I did by first selecting dimensions and then running validation calculations to check if they are sufficient as shown below. 
+
+<img src="PulleyFrameDesign.png" alt="Frame Design" width="600">
+
+I then modeled this validated frame in SolidWorks.
+
+<img src="PulleyFrame.png" alt="Frame CAD" width="600">
+
 
 
 ## Decide
