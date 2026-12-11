@@ -53,3 +53,6 @@ Pin Hole
 
 Assuming there is a hypothetical 1/8 in pin hole on the left side of the bar, the kt value would be close to 2-2.2, resulting in a max stress at the hole of about 6066 psi which is still far lower than 40,000 psi and results in a valid design.
 
+Lessons Learned
+
+This assignment taught me more about parametric modeling and how meshes effect FEA results. It also helped me familiarize myself with the solid works program. This assignment showed me how the diameter of a bar greatly effects the length of a bar when controlled for deflection.
