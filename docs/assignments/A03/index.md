@@ -55,4 +55,4 @@ Assuming there is a hypothetical 1/8 in pin hole on the left side of the bar, th
 
 Lessons Learned
 
-This assignment taught me more about parametric modeling and how meshes effect FEA results. It also helped me familiarize myself with the solid works program. This assignment showed me how the diameter of a bar greatly effects the length of a bar when controlled for deflection.
+This assignment has taught me more about parametric modeling and how meshes effect FEA results. It also helped me familiarize myself with the solid works program. This assignment showed me how the diameter of a bar greatly effects the length of a bar when controlled for deflection.
