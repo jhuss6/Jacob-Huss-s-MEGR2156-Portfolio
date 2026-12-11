@@ -18,6 +18,7 @@
 
 ## Decide
 
+I decided to go with the [McMaster-Carr 6391K113 Oil-Embedded 841 Bronze Sleeve Bearing](https://www.mcmaster.com/6391K113/) for my input shaft journal bearing and the [McMaster-Carr 6391K752 Oil-Embedded 841 Bronze Sleeve Bearing](https://www.mcmaster.com/6391K752/) for my output shaft journal bearing, as they satisfy the shaft diameters and the calculated thicknesses, though the lengths are somewhat longer—which is of no issue so long as the shaft lengths can account for it through alteration.
 
 ## Communicate
 
