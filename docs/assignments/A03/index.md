@@ -33,7 +33,7 @@ Here I applied the fixture and load to the bar as described in the assignment.
 
 <img src="A3FEAsetup.png" alt="Setting Up FEA" width="500">
 
-Here are the Von Mises, Deflection, and Strain result from my FEA. The maximum stress found was 2757 psi, which is somewhat larger than my calculated value of 2546 psi, but still results in a valid assessment as it's far less than Sy at 40,000 psi. The maximum displacement is within the parameter of 0.009 in as expected, and the strain diagram was not really needed for this assignment.
+Here are the Von Mises, Deflection, and Strain result from my FEA. 
 
 <img src="A3VonMises.png" alt="FEA Von Mises" width="500">
 
@@ -41,7 +41,9 @@ Here are the Von Mises, Deflection, and Strain result from my FEA. The maximum s
 
 <img src="A3Strain.png" alt="FEA Strain" width="500">
 
-
-
 ## Communicate
+
+Design Reflection
+
+The maximum stress found was 2757 psi, which is somewhat larger than my calculated value of 2546 psi, but still results in a valid assessment as it's far less than Sy at 40,000 psi. The maximum displacement is within the parameter of 0.009 in as expected which is to be expected as it is a limiting factor in the parametric math, and the percent difference is essentially 0% but not literally because of minor variations in the simulation modeling. The strain diagram was not really needed for this assignment. I'd trust both deflection measurements the same amount since they are essentially equal.
 
