@@ -11,7 +11,7 @@ The first step of this assignment is finding the appropriate dimensions for the 
 
 <img src="PulleyMath1.png" alt="Belt Design Math" width="600">
 
-The second step of this assignment is finding the minimum shaft diameter for a shaft made from 1060 hardened steel, the diameter coming from the calculated minimum area when the torque is applied. Here is my math for my shaft design.
+The second step of this assignment is finding the minimum shaft diameter for a shaft made from 10260 hardened steel, the diameter coming from the calculated minimum area when the torque is applied. Here is my math for my shaft design.
 
 <img src="PulleyMath2.png" alt="Shaft Design Math" width="600">
 
