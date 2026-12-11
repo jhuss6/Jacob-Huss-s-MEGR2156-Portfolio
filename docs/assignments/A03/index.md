@@ -4,27 +4,33 @@
 
 In this assignment I was tasked with designing an aluminum bar for stiffness under direct axial load, whilst limiting the deflection to 0.009 inches. To evaluate the maximum deflection I used the highest load of 500 lbf and the lowest Young's modulus of 8.5 × 10⁶ psi. I calculated the minimum geometry, built a parametric CAD model, and verified the results using Finite Element Analysis (FEA).
 
-## Analyze
+## Analyze & Decide
 
 Firstly, I listed the known values provided from the assignment, the density for standard 6061 aluminum(acquired from the default data in solid works), and the diameter of the bar(manually selected).
 
-<img src="A3Knowns.png" alt="Known Values" width="300">
+<img src="A3Knowns.png" alt="Known Values" width="500">
 
 Secondly, I listed the unknown values that I needed to solve for. These included the cross sectional area, length, volume, weight, axial stress, and safety factor. As is standard I also drew an accompanying free body diagram.
 
-<img src="A3Unknowns.png" alt="Unknown Values" width="300">
-<img src="A3FBD.png" alt="Free Body Diagram" width="300">
+<img src="A3Unknowns.png" alt="Unknown Values" width="500">
+<img src="A3FBD.png" alt="Free Body Diagram" width="500">
 
 Thirdly I consulted course materials and the internet for the necessary equations for each unknown value.
 
-<img src="A3symbolic.png" alt="Symbolic Solutions" width="300">
+<img src="A3symbolic.png" alt="Symbolic Solutions" width="500">
 
 Lastly, I manually calculated each unknown value by plugging in respective values from the known values listed and from prior calculations as I went through them.
 
-<img src="A3Numerical.png" alt="Numerical Solutions" width="300">
+<img src="A3Numerical.png" alt="Numerical Solutions" width="500">
 
+Once i had all of my manual calculations done, I could then model the bar in SolidWorks and conduct an FEA on it, validating the design.
 
-## Decide
+<img src="A3Parametric.png" alt="Parametric Modeling" width="500">
+<img src="A3FEAsetup.png" alt="Setting Up FEA" width="500">
+<img src="A3VonMises.png" alt="FEA Von Mises" width="500">
+<img src="A3Displacement.png" alt="FEA Displacement" width="500">
+<img src="A3Strain.png" alt="FEA Strain" width="500">
+
 
 
 ## Communicate
