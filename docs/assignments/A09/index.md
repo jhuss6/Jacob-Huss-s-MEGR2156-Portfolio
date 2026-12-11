@@ -3,7 +3,7 @@
 ## Objective
 
 
-## Analyze
+## Analyze & Decide
 
 Part 1: Designing the Belt
 
@@ -11,13 +11,19 @@ The first step of this assignment is finding the appropriate dimensions for the 
 
 <img src="PulleyMath1.png" alt="Belt Design Math" width="600">
 
+Part 2: Shaft Calculations
+
 The second step of this assignment is finding the minimum shaft diameter for a shaft made from AISI 1026 hardened steel, the diameter coming from the calculated minimum area when the torque is applied. Here is my math for my shaft design.
 
 <img src="PulleyMath2.png" alt="Shaft Design Math" width="600">
 
+Part 3: Journal Bearing Design
+
 The third step of this assignment is designing a journal bearing and selecting an appropriate material for it based on PV values. Ultimately I selected Teflon as my material as it's PV rating of ~10,000-15,000 psi-ft/min is more than 3x greater than my calculated 2874 psi-ft/min, and is a frequently used material for journal bearings.
 
 <img src="PulleyMath3.png" alt="Journal Bearing Design Math" width="600">
+
+Part 4: Frame Design
 
 Lastly I had to design a frame for this pulley system, which I did by first selecting dimensions and then running validation calculations to check if they are sufficient as shown below. 
 
@@ -29,8 +35,8 @@ I then modeled this validated frame in SolidWorks.
 
 <a href="PulleyFrame.SLDPRT" download>Download Frame CAD File</a>
 
-## Decide
-
-
 ## Communicate
 
+Lessons Learned:
+
+This assignment helped me to learn more about material selections and how their PV ratings drive certain selections over others. Materials are one of the most important aspects of engineering as their properties must be considered for almost any design. This assignment also taught me more about pulleys and pulley tension relations, where even though statically the two sides of the pulley belt have the same tension, dynamically they can vary greatly.
